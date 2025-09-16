@@ -9198,7 +9198,7 @@
 14	uictoribus	uictor	NOUN	A3	Case=Dat|Gender=Masc|InflClass=IndEurX|Number=Plur	13	appos	_	LiLaflcat=n3
 15	fortuna	fortuna	NOUN	A1	Case=Nom|Gender=Fem|InflClass=IndEurA|Number=Sing	18	nsubj	_	LiLaflcat=n1
 16	in	in	ADP	R	_	17	case	_	LiLaflcat=i
-17	sapientiam	sapientia	PROPN	person	Case=Acc|Gender=Fem|InflClass=IndEurA|Number=Sing	18	obl	_	LiLaflcat=n1
+17	sapientiam	sapientia	NOUN	A1	Case=Acc|Gender=Fem|InflClass=IndEurA|Number=Sing	18	obl	_	LiLaflcat=n1
 18	cessit	cedo	VERB	B3	Aspect=Perf|InflClass=LatX|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	LASLAVariant=1|LiLaflcat=v3|TraditionalMood=Indicativus|TraditionalTense=Perfectum
 
 # sent_id = Latin_Tacitus_Ger_prose-216
@@ -9437,7 +9437,7 @@
 1	inde	inde	ADV	M	AdvType=Loc|PronType=Dem	2	advmod:tmod	_	LiLaflcat=i
 2	otium	otium	NOUN	A2	Case=Nom|Gender=Neut|InflClass=IndEurO|Number=Sing	0	root	_	LiLaflcat=n2
 3	donec	donec	SCONJ	T	_	15	mark	_	LiLaflcat=i
-4	occasione	occasio	PROPN	person	Case=Abl|Gender=Fem|InflClass=IndEurX|Number=Sing	15	obl	_	LiLaflcat=n3
+4	occasione	occasio	NOUN	A3	Case=Abl|Gender=Fem|InflClass=IndEurX|Number=Sing	15	obl	_	LiLaflcat=n3
 5	discordiae	discordia	NOUN	A1	Case=Gen|Gender=Fem|InflClass=IndEurA|Number=Sing	4	nmod	_	LiLaflcat=n1
 6	nostrae	noster	DET	F	Case=Gen|Gender=Fem|InflClass=IndEurA|Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	LiLaflcat=n6
 7	et	et	CCONJ	S	_	9	cc	_	LASLAVariant=2|LiLaflcat=i
